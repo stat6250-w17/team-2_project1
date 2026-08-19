@@ -1,0 +1,65 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA CAASP_test_results_2015
+
+NOTE: Processing inline DATALINES (42 lines)
+
+NOTE: Read 42 rows from DATALINES.
+NOTE: Wrote CAASP_test_results_2015 (42 rows, 32 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CAASP_test_results_2016
+
+NOTE: Processing inline DATALINES (43 lines)
+
+NOTE: Read 42 rows from DATALINES.
+NOTE: Wrote CAASP_test_results_2016 (42 rows, 32 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA test
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote test (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA subgroup
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote subgroup (16 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA AreaKey
+
+
+NOTE: Wrote AreaKey (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA School
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote School (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table CAASP1516_analytic_file created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=CAASP1516_analytic_file
+
+NOTE: Read 84 rows from CAASP1516_analytic_file.
+NOTE: Wrote _null_ (84 rows, 36 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=CAASP1516_analytic_file
+
+NOTE: PROC PRINT completed: 10 observations printed, 36 variables

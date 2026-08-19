@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T03:12:00Z",
+  "_captured_run_id": "r_660b1386cd094190b1faf9cc4dfe4213",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CONTENTS completed: 85 observations, 36 variables",
+    "NOTE: Output dataset eng_prof has 18 observations and 5 variables.",
+    "NOTE: Output dataset econ_disadv has 18 observations and 5 variables.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

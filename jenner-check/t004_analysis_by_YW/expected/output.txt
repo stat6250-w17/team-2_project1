@@ -1,0 +1,173 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: CAASP1516_analytic_file
+Observations:  85
+Variables:     36
+
+Variables (in alphabetical order):
+
+  #  Variable                          Type    Len  Format  Label
+---  --------------------------------  ----  -----  ------  -----
+  1  Area_1_Percentage_Above_Standard   Num      8          
+  2  Area_1_Percentage_Below_Standard   Num      8          
+  3  Area_1_Percentage_Near_Standard    Num      8          
+  4  Area_2_Percentage_Above_Standard   Num      8          
+  5  Area_2_Percentage_Below_Standard   Num      8          
+  6  Area_2_Percentage_Near_Standard    Num      8          
+  7  Area_3_Percentage_Above_Standard   Num      8          
+  8  Area_3_Percentage_Below_Standard   Num      8          
+  9  Area_3_Percentage_Near_Standard    Num      8          
+ 10  Area_4_Percentage_Above_Standard   Num      8          
+ 11  Area_4_Percentage_Below_Standard   Num      8          
+ 12  Area_4_Percentage_Near_Standard    Num      8          
+ 13  CAASPP_Reported_Enrollment         Num      8          
+ 14  County                            Char     20          
+ 15  District_Name                     Char     40          
+ 16  Grade                              Num      8          
+ 17  Mean_Scale_Score                   Num      8          
+ 18  pcnt_met_and_above                 Num      8          
+ 19  Percentage_Standard_Exceeded       Num      8          
+ 20  Percentage_Standard_Met            Num      8          
+ 21  Percentage_Standard_Nearly_Met     Num      8          
+ 22  Percentage_Standard_Not_Met        Num      8          
+ 23  School_Code                        Num      8          
+ 24  School_name                       Char     40          
+ 25  Students_Tested                    Num      8          
+ 26  Students_with_Scores               Num      8          
+ 27  SubgroupCategory                  Char     40          
+ 28  SubgroupDescription               Char     80          
+ 29  Subgroup_ID                        Num      8          
+ 30  Test_Id                            Num      8          
+ 31  Test_Name                         Char     30          
+ 32  Test_Type                         Char      1          
+ 33  Test_Year                          Num      8          
+ 34  Total_CAASPP_Enrollment            Num      8          
+ 35  Total_Tested_At_Entity_Level       Num      8          
+ 36  Total_Tested_with_Scores           Num      8          
+
+-------------------------------------------------------------------------------
+
+Research Question 1: What's the difference between the mean scores of students who are economically disadvantaged and those who are not?
+   Rationale: This should help us identify what's the economic status impact on the test score and see how big it is
+
+                                                  The MEANS Procedure
+
+                                          Analysis Variable : Mean_Scale_Score
+
+                                  N
+        Subgroup_ID             Obs              N           Mean        Std Dev        Minimum        Maximum
+        ------------------------------------------------------------------------------------------------------
+        3                        16             16   2528.3625000     94.8863030   2399.2000000   2655.9000000
+        4                        16             16   2520.4812500     96.7357929   2403.8000000   2669.2000000
+        6                         4              4   2657.3000000      3.4185767   2652.7000000   2660.7000000
+        7                         4              4   2715.7500000     14.5222817   2705.5000000   2737.2000000
+        8                         4              4   2658.4000000      6.5166454   2653.3000000   2667.1000000
+        Subgroup 31               4              4   2587.2000000     11.9685700   2572.7000000   2601.9000000
+        90                        4              4   2607.5750000     13.9628973   2591.0000000   2624.3000000
+        91                        4              4   2592.8250000     15.5626422   2573.5000000   2611.1000000
+        92                        4              4   2597.3750000     15.8997641   2576.5000000   2613.4000000
+        93                        4              4   2655.8250000      5.4664888   2648.8000000   2660.5000000
+        94                        4              4   2699.0750000     12.4684602   2686.5000000   2711.6000000
+        Subgroup 111              4              4   2668.0000000      3.5080859   2664.3000000   2671.9000000
+        120                       1              1   2510.7000000              .   2510.7000000   2510.7000000
+        142                       4              4   2504.5250000     34.4156336   2460.0000000   2538.0000000
+        160                       4              4   2508.9250000     31.3148926   2465.7000000   2538.0000000
+        180                       4              4   2640.1500000     10.1556224   2628.6000000   2649.6000000
+        ------------------------------------------------------------------------------------------------------
+
+
+Based on the output above, we can see that for those who are economically doing well have a better performance on the test. But the difference is not as high
+             Research Question 2: Is the economics status has the same impact across different ethnicities?
+Rationale: By controlling one factor ethinicity, this is to help us identify if thereis any difference of economic status' impact on ethnicities and by comparing the result of different ethnicities, we can see which ethinicity is affected by theeconomic status the most
+
+                                                  The MEANS Procedure
+
+                                          Analysis Variable : Mean_Scale_Score
+
+                                  N
+        Subgroup_ID             Obs              N           Mean        Std Dev        Minimum        Maximum
+        ------------------------------------------------------------------------------------------------------
+        3                        16             16   2528.3625000     94.8863030   2399.2000000   2655.9000000
+        4                        16             16   2520.4812500     96.7357929   2403.8000000   2669.2000000
+        6                         4              4   2657.3000000      3.4185767   2652.7000000   2660.7000000
+        7                         4              4   2715.7500000     14.5222817   2705.5000000   2737.2000000
+        8                         4              4   2658.4000000      6.5166454   2653.3000000   2667.1000000
+        Subgroup 31               4              4   2587.2000000     11.9685700   2572.7000000   2601.9000000
+        90                        4              4   2607.5750000     13.9628973   2591.0000000   2624.3000000
+        91                        4              4   2592.8250000     15.5626422   2573.5000000   2611.1000000
+        92                        4              4   2597.3750000     15.8997641   2576.5000000   2613.4000000
+        93                        4              4   2655.8250000      5.4664888   2648.8000000   2660.5000000
+        94                        4              4   2699.0750000     12.4684602   2686.5000000   2711.6000000
+        Subgroup 111              4              4   2668.0000000      3.5080859   2664.3000000   2671.9000000
+        120                       1              1   2510.7000000              .   2510.7000000   2510.7000000
+        142                       4              4   2504.5250000     34.4156336   2460.0000000   2538.0000000
+        160                       4              4   2508.9250000     31.3148926   2465.7000000   2538.0000000
+        180                       4              4   2640.1500000     10.1556224   2628.6000000   2649.6000000
+        ------------------------------------------------------------------------------------------------------
+
+
+from the result above, we can indeed tell that economic wellbeing can make a difference among different ethnicities
+The impact of the eocnomic difference on different ethnicities are different and surprisingly,the impact on Asians are not the biggest. We may need to take a further look to study for thedifference impact on different ethnicities
+   Research Question 3: Which of the areas (arts or science subject) does it impact the most due to economic status?
+        Rationale: Through this, we can identify which area of study is impacted the most bythe economic status
+
+                                                  The MEANS Procedure
+
+                                          Analysis Variable : Mean_Scale_Score
+
+                                            N
+        Subgroup_ID   Test_Id             Obs              N           Mean        Std Dev        Minimum        Maximum
+        ----------------------------------------------------------------------------------------------------------------
+        3             1                     8              8   2522.6000000    102.3808436   2399.2000000   2648.8000000
+        4             1                     8              8   2523.5000000    104.6913968   2403.8000000   2669.2000000
+        6             1                     2              2   2659.7500000      1.3435029   2658.8000000   2660.7000000
+        7             1                     2              2   2707.0500000      2.1920310   2705.5000000   2708.6000000
+        8             1                     2              2   2656.5000000      4.5254834   2653.3000000   2659.7000000
+        Subgroup 31   1                     2              2   2595.1500000      9.5459415   2588.4000000   2601.9000000
+        90            1                     2              2   2617.8500000      9.1216775   2611.4000000   2624.3000000
+        91            1                     2              2   2600.7000000     14.7078210   2590.3000000   2611.1000000
+        92            1                     2              2   2609.2000000      5.9396970   2605.0000000   2613.4000000
+        93            1                     2              2   2660.1500000      0.4949747   2659.8000000   2660.5000000
+        94            1                     2              2   2688.4500000      2.7577164   2686.5000000   2690.4000000
+        Subgroup 111  1                     2              2   2667.9000000      2.8284271   2665.9000000   2669.9000000
+        142           1                     2              2   2492.0000000     45.2548340   2460.0000000   2524.0000000
+        160           1                     2              2   2494.8500000     41.2243253   2465.7000000   2524.0000000
+        180           1                     2              2   2648.6500000      1.3435029   2647.7000000   2649.6000000
+        ----------------------------------------------------------------------------------------------------------------
+
+
+from the result above, we can find out that the economic status has more impact on test group 2, whichis the scientific subject. This is probably due to the fact that wealthier family usually have study tutoring and it can have visible effect on science objects than humanity objects
+the ethnicity of the student may also reflect on the test score for different subjects. We can maybe take afurther study on the correlationship between those two
+   Research Question 3: Which of the areas (arts or science subject) does it impact the most due to economic status?
+        Rationale: Through this, we can identify which area of study is impacted the most bythe economic status
+
+                                                  The MEANS Procedure
+
+                                          Analysis Variable : Mean_Scale_Score
+
+                                            N
+        Subgroup_ID   Test_Id             Obs              N           Mean        Std Dev        Minimum        Maximum
+        ----------------------------------------------------------------------------------------------------------------
+        3             2                     8              8   2534.1250000     93.4627466   2424.5000000   2655.9000000
+        4             2                     8              8   2517.4625000     95.2435815   2421.5000000   2658.9000000
+        6             2                     2              2   2654.8500000      3.0405592   2652.7000000   2657.0000000
+        7             2                     2              2   2724.4500000     18.0312229   2711.7000000   2737.2000000
+        8             2                     2              2   2660.3000000      9.6166522   2653.5000000   2667.1000000
+        Subgroup 31   2                     2              2   2579.2500000      9.2630988   2572.7000000   2585.8000000
+        90            2                     2              2   2597.3000000      8.9095454   2591.0000000   2603.6000000
+        91            2                     2              2   2584.9500000     16.1927453   2573.5000000   2596.4000000
+        92            2                     2              2   2585.5500000     12.7986327   2576.5000000   2594.6000000
+        93            2                     2              2   2651.5000000      3.8183766   2648.8000000   2654.2000000
+        94            2                     2              2   2709.7000000      2.6870058   2707.8000000   2711.6000000
+        Subgroup 111  2                     2              2   2668.1000000      5.3740115   2664.3000000   2671.9000000
+        120           2                     1              1   2510.7000000              .   2510.7000000   2510.7000000
+        142           2                     2              2   2517.0500000     29.6277741   2496.1000000   2538.0000000
+        160           2                     2              2   2523.0000000     21.2132034   2508.0000000   2538.0000000
+        180           2                     2              2   2631.6500000      4.3133514   2628.6000000   2634.7000000
+        ----------------------------------------------------------------------------------------------------------------
+
+
+from the result above, we can find out that the economic status has more impact on test group 2, whichis the scientific subject. This is probably due to the fact that wealthier family usually have study tutoring and it can have visible effect on science objects than humanity objects
+the ethnicity of the student may also reflect on the test score for different subjects. We can maybe take afurther study on the correlationship between those two

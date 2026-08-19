@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_analysis_by_YW",
+  "source_file": "STAT6250-01_w17-team-2_project1_data_analysis_by_YW.sas",
+  "source_blob_sha": "6f55cbd7da5aad22278cd6201a1369cb48a8a554",
+  "source_commit": "5b514ddd8e7fb80ea6952e7a8ecac8329f24ca91",
+  "notes": "Same substitution as t002/t003: %include setup replaced with a direct load of the shared 85-row CAASP1516_analytic_file excerpt. From 'title1' (research question 1) onward, the three PROC FORMAT + PROC MEANS report blocks contrasting economically-disadvantaged vs. not, across ethnic/subgroup categories and test areas, are unmodified from the original file. The file's own leading proc contents/run; (redundant with the loader's) was dropped to avoid a duplicate step."
+}

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T03:18:00Z",
+  "_captured_run_id": "r_9c6637a42d31471ab3995080c436ed9d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CONTENTS completed: 85 observations, 36 variables",
+    "NOTE: FORMAT subgroup_id_fmt defined (2 ranges).",
+    "NOTE: FORMAT subgroup_id_fmt defined (18 ranges).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

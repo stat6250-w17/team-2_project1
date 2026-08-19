@@ -1,0 +1,40 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA CAASP1516_analytic_file
+
+NOTE: Processing inline DATALINES (85 lines)
+
+NOTE: Read 85 rows from DATALINES.
+NOTE: Wrote CAASP1516_analytic_file (85 rows, 36 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=CAASP1516_analytic_file
+
+NOTE: PROC CONTENTS completed: 85 observations, 36 variables
+NOTE: Option TITLE changed to Research Question: Find the mean scores of various subgroups based on  parent education level .
+NOTE: Option TITLE2 changed to Rationale: Does the parent education have an impact on student performance?              Are students with support at home able to perform better on SBAC              testing?.
+NOTE: Option TITLE3 changed to Subject : English/Language Arts.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE3 changed to Subject : Mathematics.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option FOOTNOTE1 changed to The results show that there is a definite correlation between the parent education level  and the % of students performing above standard in each assessment area..
+NOTE: Option TITLE changed to Research Question: Compare performance of boys vs. girls across different  grade levels and for each test English and Mathematics.
+NOTE: Option TITLE2 changed to Rationale: This would reveal if the SBAC testing methodology is better suited             for one gender or if the scores are relatively even..
+NOTE: Option TITLE3 changed to Subject : English/Language Arts.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE3 changed to Subject : Mathematics.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option FOOTNOTE1 changed to The difference between boys and girls for % student performing above/near/below standard is wider in English than in Math..
+NOTE: Option TITLE changed to Research Question: Find the mean scores for 2015, 2016 by grade level for                     each of the Areas of measurement for each test area                     (four areas for Language Arts and three for Mathematics).
+NOTE: Option TITLE2 changed to Rationale: Although two years data is not enought o show a trend, it would             be interesting to see which areas are consistently most             challenging to students..
+NOTE: Option TITLE3 changed to Subject : English/Language Arts.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE3 changed to Subject : Mathematics.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option FOOTNOTE1 changed to Needs further detailed comparison. But on the outset the results look fairly similar .e.g Grade 3 for English and Mathematics show a similar pattern of % above/near/belowstandards..
