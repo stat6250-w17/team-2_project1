@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_analysis_by_AS",
+  "source_file": "STAT6250-01_w17-team-2_project1_data_analysis_by_AS.sas",
+  "source_blob_sha": "1dafcca798f69c26148b8fdb3fc2c2a7aafb572d",
+  "source_commit": "5b514ddd8e7fb80ea6952e7a8ecac8329f24ca91",
+  "notes": "Same substitution as t002: %include setup replaced with a direct load of the shared 85-row CAASP1516_analytic_file excerpt. SubgroupDescription/SubgroupCategory are assigned from a Subgroup_ID lookup that reproduces the CAASPP Subgroup worksheet's literal cell text (leading space + embedded double quotes) exactly, because the AS script's own WHERE clauses (e.g. where subgroupCategory =' \"Parent Education\"') depend on that exact quoting -- this is the source data's real formatting, not a bug. From 'proc contents' onward -- all three report blocks (parent education, gender-by-grade, year-over-year by grade/area, each split by ELA vs Math) -- the code is unmodified from the original file and all subgroup filters match real rows (zero 'no observations' warnings)."
+}

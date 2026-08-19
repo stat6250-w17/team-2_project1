@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_analysis_by_AO",
+  "source_file": "STAT6250-01_w17-team-2_project1_data_analysis_by_AO.sas",
+  "source_blob_sha": "07a850865259af228c0c4525156e53db5aeb629f",
+  "source_commit": "5b514ddd8e7fb80ea6952e7a8ecac8329f24ca91",
+  "notes": "The %include-based setup macro (which pulls in STAT6250-01_w17-team-2_project1_data_preparation.sas from a path relative to the SAS EG project folder) is replaced with a direct DATA-step load of the same 85-row CAASP1516_analytic_file excerpt used in t001. From 'proc contents' onward -- all three research-question PROC MEANS blocks (English proficiency, parent education, economic disadvantage vs. Mean_Scale_Score by Test_Year) -- the code is unmodified from the original file. Added trailing PROC PRINTs of the six output datasets to surface results for the self-check."
+}

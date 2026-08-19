@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T03:15:00Z",
+  "_captured_run_id": "r_a98270addc354e0084565787fef88f96",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CONTENTS completed: 85 observations, 36 variables",
+    "NOTE: Option TITLE3 changed to Subject : Mathematics.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR", "WARNING: No observations in input data"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

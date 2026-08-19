@@ -1,0 +1,41 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA CAASP1516_analytic_file
+
+NOTE: Processing inline DATALINES (85 lines)
+
+NOTE: Read 85 rows from DATALINES.
+NOTE: Wrote CAASP1516_analytic_file (85 rows, 36 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=CAASP1516_analytic_file
+
+NOTE: PROC CONTENTS completed: 85 observations, 36 variables
+NOTE: Option TITLE changed to Research Question 1: What's the difference between the mean scores of students who are economically disadvantaged and those who are not?.
+NOTE: Option TITLE2 changed to Rationale: This should help us identify what's the economic status impact on the test score and see how big it is.
+NOTE: Option FOOTNOTE1 changed to Based on the output above, we can see that for those who are economically doing well have a better performance on the test. But the difference is not as high.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT subgroup_id_fmt defined (2 ranges).
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Research Question 2: Is the economics status has the same impact across different ethnicities?.
+NOTE: Option TITLE2 changed to Rationale: By controlling one factor ethinicity, this is to help us identify if thereis any difference of economic status' impact on ethnicities and by comparing the result of different ethnicities, we can see which ethinicity is affected by theeconomic status the most.
+NOTE: Option FOOTNOTE1 changed to from the result above, we can indeed tell that economic wellbeing can make a difference among different ethnicities.
+NOTE: Option FOOTNOTE2 changed to The impact of the eocnomic difference on different ethnicities are different and surprisingly,the impact on Asians are not the biggest. We may need to take a further look to study for thedifference impact on different ethnicities.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT subgroup_id_fmt defined (18 ranges).
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Research Question 3: Which of the areas (arts or science subject) does it impact the most due to economic status?.
+NOTE: Option TITLE2 changed to Rationale: Through this, we can identify which area of study is impacted the most bythe economic status.
+NOTE: Option FOOTNOTE1 changed to from the result above, we can find out that the economic status has more impact on test group 2, whichis the scientific subject. This is probably due to the fact that wealthier family usually have study tutoring and it can have visible effect on science objects than humanity objects.
+NOTE: Option FOOTNOTE2 changed to the ethnicity of the student may also reflect on the test score for different subjects. We can maybe take afurther study on the correlationship between those two.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT subgroup_id_fmt defined (2 ranges).
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

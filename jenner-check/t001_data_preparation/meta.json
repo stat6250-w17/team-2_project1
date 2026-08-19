@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_preparation",
+  "source_file": "STAT6250-01_w17-team-2_project1_data_preparation.sas",
+  "source_blob_sha": "a4c5239bec520958b1b412dd17d096fce1d32681",
+  "source_commit": "5b514ddd8e7fb80ea6952e7a8ecac8329f24ca91",
+  "notes": "Builds CAASP1516_analytic_file via the project's own PROC SQL UNION + PROC SORT NODUPKEY, unmodified. PROC HTTP + PROC IMPORT (which fetch CAASP_Test_Results_2015_2016.xlsx from GitHub and import its 5 worksheets) are replaced with DATA steps carrying an 85-row real excerpt of the same public CAASPP 2015/2016 research file (Fremont Unified School District, Alameda County; sourced from caaspp.cde.ca.gov), covering the subgroup IDs the team's own analysis scripts query (English fluency, parent education, economic status, gender). Added a trailing PROC PRINT(obs=10) to surface output for the self-check; not part of the original file."
+}

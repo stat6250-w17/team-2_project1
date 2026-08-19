@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T03:02:14Z",
+  "_captured_run_id": "r_bbd2e74128e04638b1072699cea9195e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table CAASP1516_analytic_file created.",
+    "NOTE: PROC SQL statement used.",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 36 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

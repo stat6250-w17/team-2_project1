@@ -1,0 +1,58 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA CAASP1516_analytic_file
+
+NOTE: Processing inline DATALINES (85 lines)
+
+NOTE: Read 85 rows from DATALINES.
+NOTE: Wrote CAASP1516_analytic_file (85 rows, 36 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=CAASP1516_analytic_file
+
+NOTE: PROC CONTENTS completed: 85 observations, 36 variables
+NOTE: Option TITLE changed to Calculating mean math scores of English-proficient students.
+NOTE: PROC MEANS
+NOTE: Output dataset eng_prof has 18 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE2 changed to Calculating mean math scores of non-English-proficient students.
+NOTE: PROC MEANS
+NOTE: Output dataset non_eng_prof has 18 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: Option FOOTNOTE1 changed to CAASP Math Test Results 2015,2016.
+NOTE: Option TITLE changed to Calculating mean math scores of students whose parents have not     attended college.
+NOTE: PROC MEANS
+NOTE: Output dataset parent_no_college has 18 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE2 changed to Calculating mean math scores of students whose parents have     attended at least some college or beyond.
+NOTE: PROC MEANS
+NOTE: Output dataset parent_some_college has 18 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: Option FOOTNOTE1 changed to CAASP Math Test Results 2015,2016.
+NOTE: Option TITLE changed to Calculating mean math scores of students who are economically disadvantaged.
+NOTE: PROC MEANS
+NOTE: Output dataset econ_disadv has 18 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE2 changed to Calculating mean math scores of students who are not economically     disadvantaged.
+NOTE: PROC MEANS
+NOTE: Output dataset no_econ_disadv has 18 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: Option FOOTNOTE1 changed to CAASP Math Test Results 2015,2016.
+NOTE: PROC PRINT data=eng_prof
+
+NOTE: PROC PRINT completed: 18 observations printed, 5 variables
+NOTE: PROC PRINT data=non_eng_prof
+
+NOTE: PROC PRINT completed: 18 observations printed, 5 variables
+NOTE: PROC PRINT data=parent_no_college
+
+NOTE: PROC PRINT completed: 18 observations printed, 5 variables
+NOTE: PROC PRINT data=parent_some_college
+
+NOTE: PROC PRINT completed: 18 observations printed, 5 variables
+NOTE: PROC PRINT data=econ_disadv
+
+NOTE: PROC PRINT completed: 18 observations printed, 5 variables
+NOTE: PROC PRINT data=no_econ_disadv
+
+NOTE: PROC PRINT completed: 18 observations printed, 5 variables
